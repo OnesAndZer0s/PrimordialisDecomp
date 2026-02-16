@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PROJECT>
+    <PROJECT_DATA_XML_NAME NAME="DISPLAY_DATA">
+        <SAVE_STATE>
+            <ARRAY NAME="EXPANDED_PATHS" TYPE="string">
+                <A VALUE="Primordialis:" />
+            </ARRAY>
+            <STATE NAME="SHOW_TABLE" TYPE="boolean" VALUE="false" />
+        </SAVE_STATE>
+    </PROJECT_DATA_XML_NAME>
+    <PROJECT_DATA_XML_NAME NAME="LOADER_OPTIONS">
+        <SAVE_STATE>
+            <STATE NAME="Library Destination Folder" TYPE="string" VALUE="/" />
+            <ARRAY NAME="Library Search Paths" TYPE="string">
+                <A VALUE="/home/tayler/Programming/ICannotBelieveIAmBuildingGLibC/build" />
+                <A VALUE="." />
+                <A VALUE="/bin" />
+                <A VALUE="/lib" />
+                <A VALUE="/lib64" />
+                <A VALUE="/lib/x86_64-linux-gnu" />
+                <A VALUE="/lib/aarch64-linux-gnu" />
+                <A VALUE="/usr/bin" />
+                <A VALUE="/usr/lib" />
+                <A VALUE="/usr/X11R6/bin" />
+                <A VALUE="/usr/X11R6/lib" />
+                <A VALUE="/usr/java/packages/lib" />
+                <A VALUE="/usr/lib64" />
+            </ARRAY>
+        </SAVE_STATE>
+    </PROJECT_DATA_XML_NAME>
+    <TOOL_MANAGER ACTIVE_WORKSPACE="Workspace">
+        <WORKSPACE NAME="Workspace" ACTIVE="true" />
+    </TOOL_MANAGER>
+</PROJECT>
+
